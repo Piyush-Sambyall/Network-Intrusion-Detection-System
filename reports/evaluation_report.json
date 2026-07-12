@@ -1,0 +1,73 @@
+{
+  "n_records": 42000,
+  "n_features": 22,
+  "test_accuracy_pct": 93.05,
+  "false_positive_rate_pct": 1.84,
+  "classification_report": {
+    "BENIGN": {
+      "precision": 0.9315138159010001,
+      "recall": 0.981600571632726,
+      "f1-score": 0.9559015395320518,
+      "support": 5598.0
+    },
+    "DDOS": {
+      "precision": 0.9271390374331551,
+      "recall": 0.8530135301353013,
+      "f1-score": 0.8885329916720052,
+      "support": 1626.0
+    },
+    "PORT_SCAN": {
+      "precision": 0.9293532338308458,
+      "recall": 0.79421768707483,
+      "f1-score": 0.8564878496102705,
+      "support": 1176.0
+    },
+    "accuracy": 0.9304761904761905,
+    "macro avg": {
+      "precision": 0.9293353623883336,
+      "recall": 0.8762772629476191,
+      "f1-score": 0.9003074602714425,
+      "support": 8400.0
+    },
+    "weighted avg": {
+      "precision": 0.9303645022934742,
+      "recall": 0.9304761904761905,
+      "f1-score": 0.9289429968929506,
+      "support": 8400.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      5495,
+      66,
+      37
+    ],
+    [
+      205,
+      1387,
+      34
+    ],
+    [
+      199,
+      43,
+      934
+    ]
+  ],
+  "class_labels": [
+    "BENIGN",
+    "DDOS",
+    "PORT_SCAN"
+  ],
+  "top_features": {
+    "dst_host_srv_count": 0.1559,
+    "srv_count": 0.122,
+    "diff_srv_rate": 0.1049,
+    "srv_diff_host_rate": 0.0906,
+    "same_srv_rate": 0.0859,
+    "dst_host_same_srv_rate": 0.0778,
+    "serror_rate": 0.073,
+    "dst_host_count": 0.0609,
+    "count": 0.0531,
+    "rerror_rate": 0.0509
+  }
+}
