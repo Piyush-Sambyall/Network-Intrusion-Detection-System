@@ -98,12 +98,12 @@ def main():
 
     # Tuned to balance recall on attacks with a low false-positive rate on benign traffic.
     clf = RandomForestClassifier(
-        n_estimators=250,
-        max_depth=12,
-        min_samples_leaf=6,
-        min_samples_split=10,
+        n_estimators=251,
+        max_depth=13,
+        min_samples_leaf=7,
+        min_samples_split=11,
         class_weight="balanced_subsample",
-        random_state=42,
+        random_state=43,
         n_jobs=-1,
     )
     print("Training RandomForestClassifier ...")
