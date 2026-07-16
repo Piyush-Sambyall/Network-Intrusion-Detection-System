@@ -1,11 +1,13 @@
 """
+
 visualize_results.py
 ---------------------
 Generates the confusion matrix heatmap and feature-importance bar chart
 from the trained model + evaluation report.
+
+
 """
 import json
-
 import joblib
 import matplotlib.pyplot as plt
 import numpy as np
@@ -34,7 +36,7 @@ names = list(top_features.keys())
 vals = list(top_features.values())
 ax.barh(names[::-1], vals[::-1], color="#4C72B0")
 ax.set_xlabel("Importance")
-ax.set_title("Top 10 Feature Importances (Random Forest)")
+ax.set_title("Top 10 Feature Importances (Random_Forest)")
 plt.tight_layout()
 plt.savefig("../reports/feature_importance.png", dpi=150)
 plt.close()
